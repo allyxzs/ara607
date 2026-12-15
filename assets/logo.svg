@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect x="52" y="18" width="88" height="20" rx="4" fill="#b8b0a0" stroke="#8f887a" stroke-width="3"/>
+  <path d="M62 18 V38 M78 18 V38 M94 18 V38 M110 18 V38 M126 18 V38" stroke="#8f887a" stroke-width="4"/>
+  <rect x="42" y="38" width="108" height="138" rx="16" fill="#b5542d" stroke="#ffffff" stroke-width="5"/>
+  <rect x="56" y="50" width="14" height="114" fill="rgba(255,255,255,0.35)"/>
+  <rect x="62" y="72" width="68" height="52" fill="#fdf8ec" stroke="#b5542d" stroke-width="3" stroke-dasharray="5 4"/>
+  <text x="96" y="94" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#4a3520">2026-12-15</text>
+  <text x="96" y="114" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#7a5c38">backup</text>
+  <ellipse cx="128" cy="146" rx="30" ry="20" fill="#fdf8ec" stroke="#5c7a2e" stroke-width="4" transform="rotate(-8 128 146)"/>
+  <text x="128" y="151" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#5c7a2e">✓ selo</text>
+</svg>
