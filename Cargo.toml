@@ -1,0 +1,18 @@
+[package]
+name = "ara607"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 607 Backup Automático — cópias programadas e verificadas, locais, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara607"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara607"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false

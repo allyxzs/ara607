@@ -1,0 +1,8 @@
+*.rs linguist-language=Rust linguist-detectable=true
+*.toml linguist-detectable=false
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.gif binary
+*.png binary
+bin/ara607 text eol=lf
+Makefile text eol=lf
